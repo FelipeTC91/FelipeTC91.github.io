@@ -3,3 +3,5 @@ main:
     url: /
   - title: "Publications"
     url: /publications/
+  - title: "Students"
+  url: /students/
