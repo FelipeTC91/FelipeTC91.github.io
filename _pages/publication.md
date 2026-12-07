@@ -63,7 +63,7 @@ header:
     </p>
     <!-- Pequeña descripción del trabajo -->
     <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
-      Here, we evaluated how future climate change and land-use transformation will affect the endemic and vulnerable Santander coral snake (Micrurus sangilensis) in northeastern Colombia (same as we did for Aoutus limurinus complex). Using ecological niche models and a 2050 land-cover vulnerability index, we found a potentisl average ~25% loss of climatically suitable habitat across future emission scenarios, while over 37% of remaining suitable areas face high vulnerability to human land-use change—especially between 900 and 2,000 m elevation. Our findings highlight the value of integrating habitats into protected area networks, restoring degraded forests, and prioritizing conservation across low- to moderate-vulnerability zones to maintain landscape connectivity
+      Here, we evaluated how future climate change and land-use transformation will affect the endemic and vulnerable Santander coral snake (Micrurus sangilensis) in northeastern Colombia (same as we did for Aoutus limurinus complex). Using ecological niche models and a 2050 land-cover vulnerability index, we found a potentisl average ~25% loss of climatically suitable habitat across future emission scenarios, while over 37% of remaining suitable areas face high vulnerability to human land-use change—especially between 900 and 2,000 m elevation. Our findings highlight the value of integrating habitats into protected area networks, restoring degraded forests, and prioritizing conservation across low- to moderate-vulnerability zones to maintain landscape connectivity.
     </p>
   </div>
 </div>
@@ -132,7 +132,7 @@ identified areas where transformation patterns have intensified in areas of slig
     </p>
     <!-- Pequeña descripción del trabajo -->
     <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
-      In this study, we modeled the current and future geographic distribution of the common vampire bat (<em>Desmodus rotundus</em>) and examined how climatic suitability, livestock density, and ecological degradation relate to bovine paralytic rabies cases across Mexico. While the species maintains broad stability across its current range, future climate scenarios project potential expansion into northern Mexico and parts of the southern United States, highlighting the need for ongoing surveillance, vaccination, and One Health management. Further, we found that <em>Desmodus rotundus</em> suitability best explained rabies cases among other predictors
+      In this study, we modeled the current and future geographic distribution of the common vampire bat (<em>Desmodus rotundus</em>) and examined how climatic suitability, livestock density, and ecological degradation relate to bovine paralytic rabies cases across Mexico. While the species maintains broad stability across its current range, future climate scenarios project potential expansion into northern Mexico and parts of the southern United States, highlighting the need for ongoing surveillance, vaccination, and One Health management. Further, we found that <em>Desmodus rotundus</em> suitability best explained rabies cases among other predictors.
     </p>
   </div>
 </div>
