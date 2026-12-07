@@ -48,9 +48,37 @@ header:
   </div>
 </div>
 
-* Arango-Lozano, J., Orozco Montilla, S., **Toro-Cardona, F. A.**, & Ramírez-Chaves, H. (2026). Challenging the allopatric patterns of threatened night monkeys: ecological niche modeling within the Aotus lemurinus complex. *Mammalia*. [DOI: 10.1515/mammalia-2025-0076](https://doi.org/10.1515/mammalia-2025-0076)
+<div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
+  <!-- Imagen miniatura -->
+  <img src="/assets/images/Lozano et al_2026_Aoutus.jpg" alt="Challenging the allopatric patterns of night monkeys: ecological niche modeling within the Aotus lemurinus complex" style="width: 500px; height: auto; min-width: 500px; margin-right: 18px; border-radius: 4px; border: 1px solid #ddd; object-fit: cover;">
+  
+  <!-- Contenido -->
+  <div>
+    <p style="margin: 0 0 6px 0; line-height: 1.4; font-size: 0.93em;">
+      Arango-Lozano, J., Montilla, S. O., <strong>Toro-Cardona, F. A.</strong>, &amp; Ramírez-Chaves, H. E. (2026). Challenging the allopatric patterns of night monkeys: ecological niche modeling within the <em>Aotus lemurinus</em> complex. <em>Mammalia</em>. <a href="https://doi.org/10.1515/mammalia-2025-0076" target="_blank">[DOI]</a>
+    </p>
+    <!-- Pequeña descripción del trabajo -->
+    <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
+      In this study, we used ecological niche modeling and climatic niche similarity analyses to test the long-standing allopatric distribution hypothesis for <em>Aotus griseimembra</em>, <em>Aotus lemurinus</em>, and <em>Aotus zonalis</em>. Our results reveal potential areas of overlap and parapatric transition—especially between <em>A. griseimembra</em> and <em>A. lemurinus</em> across inter-Andean valleys and near the Colombia–Panama border—while supporting phylogenetic niche conservatism and highlighting the conservation value of transitional habitats. Interestingly a later study (see below) revealed new phylogenetic relations in this complex 😅
+    </p>
+  </div>
+</div>
 
-* Montilla, S., Arango-Lozano, J., **Toro-Cardona, F. A.**, Ramírez-Chaves, H. E., Di Fiore, A., & Link, A. (2026). Phylogeography and niche modeling of night monkeys (Aotus) in northwestern south America. *International Journal of Primatology*. [DOI: 10.1007/s10764-025-00532-z](https://doi.org/10.1007/s10764-025-00532-z)
+<div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
+  <!-- Imagen miniatura -->
+  <img src="/assets/images/Montilla et al_2026.jpg" alt="Phylogeography and Niche Modeling of Night Monkeys (Aotus) in Northwestern South America" style="width: 500px; height: auto; min-width: 500px; margin-right: 18px; border-radius: 4px; border: 1px solid #ddd; object-fit: cover;">
+  
+  <!-- Contenido -->
+  <div>
+    <p style="margin: 0 0 6px 0; line-height: 1.4; font-size: 0.93em;">
+      Montilla, S. O., Arango-Lozano, J., <strong>Toro-Cardona, F. A.</strong>, Ramírez-Chaves, H. E., Di Fiore, A., &amp; Link, A. (2026). Phylogeography and niche modeling of night monkeys (<em>Aotus</em>) in northwestern South America. <em>International Journal of Primatology</em>. <a href="https://doi.org/10.1007/s10764-025-00532-z" target="_blank">[DOI]</a>
+    </p>
+    <!-- Pequeña descripción del trabajo -->
+    <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
+      Here we combined evidence from mitochondrial DNA from 93 sites, ecological niche modeling, and hair-length measurements across elevations to understand the phylogeographic patterns of Noght Monkeys. We recovered four main clades structured primarily across the Andes and the upper/middle sections of the Magdalena River rather than by a strict 1,000 m elevational split. Climatic niches showed no significant divergence between trans-Andean clades, and hair length increased with elevation on both sides of the river, pointing to parallel ecological responses and cryptic diversity. Further, mitochondrial data split Aotus across the Andes and Magdalena River—forming three major lineages and four clades—rather than following a strict 1,000 m elevation boundary. 
+    </p>
+  </div>
+</div>
 
 <div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
   <!-- Imagen miniatura -->
@@ -68,7 +96,21 @@ header:
   </div>
 </div>
 
-* Rivera‐Gutierrez, H. F., Gomez‐Gomez, O. A., Montoya‐Jaramillo, V., **Toro‐Cardona, F. A.**, & Pinzon‐Cardenas, P. (2026). Disentangling the Evolutionary Cause–Effect Relationships of Environment, Sexual Selection, and Body Size with Birdsong Frequency. *Ecology and Evolution*, 16(4), e73351. [DOI: 10.1002/ece3.73351](https://doi.org/10.1002/ece3.73351)
+<div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
+  <!-- Imagen miniatura -->
+  <img src="/assets/images/Rivera et al_2026.jpg" alt="Disentangling the Evolutionary Cause-Effect Relationships of Environment, Sexual Selection, and Body Size With Birdsong Frequency" style="width: 500px; height: auto; min-width: 500px; margin-right: 18px; border-radius: 4px; border: 1px solid #ddd; object-fit: cover;">
+  
+  <!-- Contenido -->
+  <div>
+    <p style="margin: 0 0 6px 0; line-height: 1.4; font-size: 0.93em;">
+      Rivera-Gutierrez, H. F., Gomez-Gomez, O. A., Montoya-Jaramillo, V., <strong>Toro-Cardona, F. A.</strong>, &amp; Pinzon-Cardenas, P. (2026). Disentangling the evolutionary cause-effect relationships of environment, sexual selection, and body size with birdsong frequency. <em>Ecology and Evolution</em>, 16, e73351. <a href="https://doi.org/10.1002/ece3.73351" target="_blank">[DOI]</a>
+    </p>
+    <!-- Pequeña descripción del trabajo -->
+    <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
+      Using Phylogenetic Path Analysis across 472 Neotropical passerine species and 100 phylogenies, we found that a single causal model consistently explained song frequency variation. Morphology constrained song frequencies, sexual selection acted both directly and via body size/dimorphism, and tree cover influenced song directly while also shaping morphology and sexual dimorphism. Habitat structure and sexual selection influence song not only directly, but also indirectly by shaping morphological traits and sexual dimorphism, demonstrating that simple linear models fail to capture the complexity of these evolutionary pathways. 
+    </p>
+  </div>
+</div>
 
 ### 2025
 
