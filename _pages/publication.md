@@ -52,7 +52,21 @@ header:
 
 * Montilla, S., Arango-Lozano, J., **Toro-Cardona, F. A.**, Ramírez-Chaves, H. E., Di Fiore, A., & Link, A. (2026). Phylogeography and niche modeling of night monkeys (Aotus) in northwestern south America. *International Journal of Primatology*. [DOI: 10.1007/s10764-025-00532-z](https://doi.org/10.1007/s10764-025-00532-z)
 
-* Arango-Lozano, J., Angarita-Corzo, K., & **Toro-Cardona, F. A.** (2026). Assessing the Climatic Vulnerability of the Micrurus sangilensis (Niceforo Maria, 1942) under Future Scenarios. *Acta Herpetologica*. [DOI: 10.36253/a_h-18167](https://doi.org/10.36253/a_h-18167)
+<div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
+  <!-- Imagen miniatura -->
+  <img src="/assets/images/Arango-Lozano et al_2026_micrurus.jpg" alt="Assessing the Climatic Vulnerability of Micrurus sangilensis under Future Scenarios" style="width: 500px; height: auto; min-width: 500px; margin-right: 18px; border-radius: 4px; border: 1px solid #ddd; object-fit: cover;">
+  
+  <!-- Contenido -->
+  <div>
+    <p style="margin: 0 0 6px 0; line-height: 1.4; font-size: 0.93em;">
+      Arango-Lozano, J., Angarita-Corzo, K., &amp; <strong>Toro-Cardona, F. A.</strong> (2026). Assessing the Climatic Vulnerability of the <em>Micrurus sangilensis</em> (Niceforo Maria, 1942) under Future Scenarios. <em>Acta Herpetologica</em>. <a href="https://doi.org/10.36253/a_h-18167" target="_blank">[DOI]</a>
+    </p>
+    <!-- Pequeña descripción del trabajo -->
+    <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
+      Here, we evaluated how future climate change and land-use transformation will affect the endemic and vulnerable Santander coral snake (Micrurus sangilensis) in northeastern Colombia (same as we did for Aoutus limurinus complex). Using ecological niche models and a 2050 land-cover vulnerability index, we found a potentisl average ~25% loss of climatically suitable habitat across future emission scenarios, while over 37% of remaining suitable areas face high vulnerability to human land-use change—especially between 900 and 2,000 m elevation. Our findings highlight the value of integrating habitats into protected area networks, restoring degraded forests, and prioritizing conservation across low- to moderate-vulnerability zones to maintain landscape connectivity
+    </p>
+  </div>
+</div>
 
 * Rivera‐Gutierrez, H. F., Gomez‐Gomez, O. A., Montoya‐Jaramillo, V., **Toro‐Cardona, F. A.**, & Pinzon‐Cardenas, P. (2026). Disentangling the Evolutionary Cause–Effect Relationships of Environment, Sexual Selection, and Body Size with Birdsong Frequency. *Ecology and Evolution*, 16(4), e73351. [DOI: 10.1002/ece3.73351](https://doi.org/10.1002/ece3.73351)
 
@@ -74,7 +88,21 @@ header:
   </div>
 </div>
 
-* Arango-Lozano, J., **Toro-Cardona, F. A.**, Orozco Montilla, S., & Ramírez-Chaves, H. (2025). Ecological forecasting for night monkeys within the Aotus lemurinus complex (Primates, Aotidae): Climate change and habitat vulnerability. *International Journal of Primatology*. [DOI: 10.1007/s10764-024-00481-z](https://doi.org/10.1007/s10764-024-00481-z)
+<div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
+  <!-- Imagen miniatura -->
+  <img src="/assets/images/Lozano et al_2025.jpg" alt="Ecological forecasting for night monkeys within the Aotus lemurinus complex" style="width: 500px; height: auto; min-width: 500px; margin-right: 18px; border-radius: 4px; border: 1px solid #ddd; object-fit: cover;">
+  
+  <!-- Contenido -->
+  <div>
+    <p style="margin: 0 0 6px 0; line-height: 1.4; font-size: 0.93em;">
+      Arango-Lozano, J., <strong>Toro-Cardona, F. A.</strong>, Orozco Montilla, S., &amp; Ramírez-Chaves, H. (2025). Ecological forecasting for night monkeys within the <em>Aotus lemurinus</em> complex (Primates, Aotidae): Climate change and habitat vulnerability. <em>International Journal of Primatology</em>. <a href="https://doi.org/10.1007/s10764-024-00481-z" target="_blank">[DOI]</a>
+    </p>
+    <!-- Pequeña descripción del trabajo -->
+    <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
+      Here, we evaluated how future climate change and habitat transformation vulnerability may impact the three night monkey species in the Aotus lemurinus complex (A. griseimembra, A. lemurinus, and A. zonalis). Using ecological niche models and a land-cover vulnerability index, we found that suitable habitats are projected to shrink across the complex, particularly for A. griseimembra, facing the steepest losses—especially in lowland. Our findings underscore the importance of protecting stable forest areas, restoring degraded habitats, and prioritizing conservation planning across moderately vulnerable zones to maintain connectivity for these primates.
+    </p>
+  </div>
+</div>
 
 <div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
   <!-- Imagen miniatura -->
@@ -93,7 +121,21 @@ identified areas where transformation patterns have intensified in areas of slig
   </div>
 </div>
 
-* Olave-Leyva, J. I., Martines-Burnes, J., **Toro-Cardona, F. A.**, Aguilar-Satién, A., Aréchiga-Ceballos, N., Barrios-García, H., & Soria-Díaz, L. (2025). Distribution of Desmodus rotundus and its implications for rabies in Mexico. *EcoHealth*. [DOI: 10.1007/s10393-025-01719-9](https://doi.org/10.1007/s10393-025-01719-9)
+<div style="display: flex; align-items: flex-start; margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eaeaea;">
+  <!-- Imagen miniatura -->
+  <img src="/assets/images/Olave et al 2025.jpg" alt="Distribution of Desmodus rotundus and Its Implications for Rabies in Mexico" style="width: 500px; height: auto; min-width: 500px; margin-right: 18px; border-radius: 4px; border: 1px solid #ddd; object-fit: cover;">
+  
+  <!-- Contenido -->
+  <div>
+    <p style="margin: 0 0 6px 0; line-height: 1.4; font-size: 0.93em;">
+      Olave-Leyva, J. I., Martines-Burnes, J., <strong>Toro-Cardona, F. A.</strong>, Aguilar-Satién, A., Aréchiga-Ceballos, N., Barrios-García, H., &amp; Soria-Díaz, L. (2025). Distribution of <em>Desmodus rotundus</em> and its implications for rabies in Mexico. <em>EcoHealth</em>. <a href="https://doi.org/10.1007/s10393-025-01719-9" target="_blank">[DOI]</a>
+    </p>
+    <!-- Pequeña descripción del trabajo -->
+    <p style="margin: 0; font-size: 0.93em; color: #555; line-height: 1.4;">
+      In this study, we modeled the current and future geographic distribution of the common vampire bat (<em>Desmodus rotundus</em>) and examined how climatic suitability, livestock density, and ecological degradation relate to bovine paralytic rabies cases across Mexico. While the species maintains broad stability across its current range, future climate scenarios project potential expansion into northern Mexico and parts of the southern United States, highlighting the need for ongoing surveillance, vaccination, and One Health management. Further, we found that <em>Desmodus rotundus</em> suitability best explained rabies cases among other predictors
+    </p>
+  </div>
+</div>
 
 ### 2024
 
